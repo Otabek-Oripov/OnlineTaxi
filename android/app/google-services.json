@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918285854716",
+    "project_id": "onlinetaxi-72e3b",
+    "storage_bucket": "onlinetaxi-72e3b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918285854716:android:49a34d29735df0e90af479",
+        "android_client_info": {
+          "package_name": "com.example.onlinetaxi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyYopmsFe4UYsiLKByAQVGPcBQBOZyk50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
